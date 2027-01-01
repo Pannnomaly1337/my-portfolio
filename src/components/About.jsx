@@ -16,10 +16,10 @@ export default function About() {
                     <p className="eyebrow">Where creativity meets code</p>
                     <h2>From the science lab<br />to the code editor.</h2>
                     <p>
-                        I hold a <b>B.Sc. in Biology</b> and spent years training in analytical, evidence-driven thinking. I now bring that same rigor to software — building <b>modern, scalable web applications</b> from frontend to backend.
+                        I hold a <b>B.Sc. in Biology (First-Class Honors)</b> and spent years training in analytical, evidence-driven thinking. After retraining through <b>Generation Thailand&apos;s full-stack bootcamp</b>, I now bring that same rigor to the <b>frontend</b> — building fast, accessible, responsive interfaces with React, Next.js and TypeScript, backed by a solid grasp of the full stack.
                     </p>
                     <p>
-                        Driven by curiosity and continuous learning, I enjoy experimenting with new technologies and shipping real, functional products that solve real problems.
+                        Driven by curiosity and continuous learning, I enjoy turning ideas into real, working products — and sweating the details that make a UI feel effortless.
                     </p>
                     <div className="about-tags">
                         {TAGS.map((t) => (
