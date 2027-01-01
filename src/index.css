@@ -321,7 +321,7 @@
 }
 .hero-lead {
   font-size: clamp(1.05rem, 1.6vw, 1.3rem);
-  max-width: 34ch;
+  max-width: 54ch;
   margin-bottom: 2rem;
   color: var(--text-color);
 }
@@ -408,17 +408,11 @@
 .hero-portrait {
   position: relative;
   z-index: 1;
-  width: min(420px, 100%);
-  border-radius: 2rem;
-  background: radial-gradient(
-    120% 120% at 50% 0,
-    hsla(var(--hue), 60%, 30%, 0.25),
-    transparent 60%
-  );
+  width: min(440px, 100%);
 }
 .hero-portrait img {
   width: 100%;
-  border-radius: 2rem;
+  filter: drop-shadow(0 26px 55px rgba(0, 0, 0, 0.55));
 }
 .hero-social {
   display: flex;
